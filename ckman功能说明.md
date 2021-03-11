@@ -43,7 +43,7 @@
 
 登陆成功后会进入如下所示的主页：
 
-![image-20210301131043176](img/image-20210301131043176.png)
+![](https://github.com/YenchangChan/ckman/blob/main/docs/img/image-20210301131043176.png)
 
 在主页上，除了有创建集群和导入集群等操作按钮外，还有集群展示的列表。
 
